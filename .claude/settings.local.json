@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.falabella.com.pe)",
+      "WebFetch(domain:www.plazavea.com.pe)",
+      "WebFetch(domain:listado.mercadolibre.com.pe)",
+      "WebFetch(domain:www.oechsle.pe)",
+      "WebFetch(domain:www.ripley.com.pe)",
+      "WebFetch(domain:ishop.pe)",
+      "WebFetch(domain:www.mercadolibre.com.pe)",
+      "WebFetch(domain:simple.ripley.com.pe)",
+      "WebFetch(domain:www.sodimac.com.pe)",
+      "WebFetch(domain:www.promart.pe)",
+      "WebFetch(domain:www.tottus.com.pe)",
+      "WebFetch(domain:www.wong.pe)"
+    ]
+  }
+}
